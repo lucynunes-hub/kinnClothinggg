@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedido - Kinn Clothing</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Kinn Clothing</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="produtos.html">Produtos</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="pedido.html">Pedido</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Finalize Seu Pedido</h1>
+            <p>Preencha os dados abaixo e garanta suas peças favoritas</p>
+        </section>
+
+               
+            </div>
+
+            <form class="form-pedido">
+                <h2> Dados Pessoais</h2>
+                
+                <div class="form-grid">
+                    <div class="input-group">
+                        <label>Nome Completo </label>
+                        <input type="text" placeholder="Seu nome completo" required>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label>E-mail </label>
+                        <input type="email" placeholder="seu@email.com" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Telefone </label>
+                        <input type="tel" placeholder="(11) 99999-9999" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label>CPF </label>
+                        <input type="text" placeholder="000.000.000-00" required>
+                    </div>
+                </div>
+
+                <h2>Endereço de Entrega</h2>
+                <div class="form-grid">
+                    <div class="input-group">
+                        <label>CEP </label>
+                        <input type="text" placeholder="00000-000" required>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label>Endereço </label>
+                        <input type="text" placeholder="Rua, número" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Complemento</label>
+                        <input type="text" placeholder="Apartamento, bloco...">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Cidade </label>
+                        <input type="text" placeholder="Sua cidade" required>
+                    </div>
+                </div>
+
+                <h2> Forma de Pagamento</h2>
+                <div class="pagamento-opcoes">
+                    <label class="opcao-pagamento">
+                        <input type="radio" name="pagamento" value="cartao" checked>
+                        <span> Cartão de Crédito</span>
+                    </label>
+                    
+                    <label class="opcao-pagamento">
+                        <input type="radio" name="pagamento" value="pix">
+                        <span> PIX</span>
+                    </label>
+                </div>
+
+                <div class="termos">
+                    <label>
+                        <input type="checkbox" required>
+                        Concordo com os termos e condições e política de privacidade
+                    </label>
+                </div>
+
+                <button type="submit" class="btn-finalizar">
+                     Finalizar Pedido
+                </button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="contato">
+                <h3>Dúvidas?</h3>
+                <p> (56) 4022-8922</p>
+                <p> kinnclothing@gmail.com</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
